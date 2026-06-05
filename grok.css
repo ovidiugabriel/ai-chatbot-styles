@@ -1,0 +1,65 @@
+/* Mariana style for Grok */
+
+/* general background */
+body,
+.px-gutter,
+.z-40,
+div[data-sidebar="sidebar"],
+aside,
+aside .bg-surface-l1
+{
+  background: rgb(42,49,57) !important; 
+}
+
+
+
+/* for code blocks in the response */
+.shiki { 
+  background: rgb(48, 56, 65) !important;
+}
+
+/* code header */
+\@container\/mainview .flex-row:first-child {
+  background: rgb(48, 56, 65) !important; 
+  border-bottom: 2px solid #444;
+}
+
+/* table rows  in the response*/
+.leading-snug {
+  background: rgb(48, 56, 65) !important;
+}
+
+/* user input  ---------------------------------------------- */
+div[data-testid="user-message"] .response-content-markdown ,
+.ProseMirror
+{
+  font-family:  Consolas;
+  font-size: 14px;
+}
+
+div[data-testid="user-message"] p {
+  color: gold;
+}
+
+.ProseMirror p {
+  color:  darkorange  !important;
+}
+/* end user input ------------------------------------------ */
+
+/* padding above user input box */
+.z-40 {
+  margin-top: 30px;
+}
+
+/* remove ugly bar at the top */
+.h-16 {
+  display: none;
+}
+
+.gap-0\.5 {
+  border-bottom: none !important;
+}
+
+div[data-state="closed"] a {
+  border-bottom: none !important;
+}
